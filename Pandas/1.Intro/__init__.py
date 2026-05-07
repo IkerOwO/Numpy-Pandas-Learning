@@ -41,7 +41,3 @@ print(dfIndex)
 print("-------------------------")
 print("Locate row 2 with the index")
 print(dfIndex.loc["Persona 3"])
-
-
-
-
